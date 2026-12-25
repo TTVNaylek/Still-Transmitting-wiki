@@ -1,0 +1,11 @@
+name: Idea
+description: Suggest something for the pack
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What it would change for the player
+    validations:
+      required: true

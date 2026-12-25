@@ -1,0 +1,35 @@
+name: Bug report
+description: Something broke, crashed or looks wrong
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Bottom left corner of the title screen
+      placeholder: 0.3.2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you saw, what you expected
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you playing?
+      options: [Singleplayer, LAN world, Dedicated server]
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or crash report
+      description: Drop logs/latest.log or the crash report here. A log can show your username.
+  - type: textarea
+    id: more
+    attributes:
+      label: Added or removed mods, computer, pictures
