@@ -6,6 +6,7 @@ An open-world zombie survival modpack for **Minecraft 1.21.1 (NeoForge)**. Noise
 your radio are not always alive.
 
 - **[Report a bug or suggest something](https://github.com/TTVNaylek/Still-Transmitting-wiki/issues)**
+- **[Join the Discord](https://discord.gg/2BWYNDxcw9)**: Deep Signal, the server for all my Minecraft projects
 
 This repository only holds the pictures and the bug reports. The pack is not downloaded from here.
 
